@@ -1,0 +1,14 @@
+/Users/akashadhikari/Desktop/w3Ws/workshop3/bin/Debug/net10.0/workshop3
+/Users/akashadhikari/Desktop/w3Ws/workshop3/bin/Debug/net10.0/workshop3.deps.json
+/Users/akashadhikari/Desktop/w3Ws/workshop3/bin/Debug/net10.0/workshop3.runtimeconfig.json
+/Users/akashadhikari/Desktop/w3Ws/workshop3/bin/Debug/net10.0/workshop3.dll
+/Users/akashadhikari/Desktop/w3Ws/workshop3/bin/Debug/net10.0/workshop3.pdb
+/Users/akashadhikari/Desktop/w3Ws/workshop3/obj/Debug/net10.0/workshop3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/akashadhikari/Desktop/w3Ws/workshop3/obj/Debug/net10.0/workshop3.AssemblyInfoInputs.cache
+/Users/akashadhikari/Desktop/w3Ws/workshop3/obj/Debug/net10.0/workshop3.AssemblyInfo.cs
+/Users/akashadhikari/Desktop/w3Ws/workshop3/obj/Debug/net10.0/workshop3.csproj.CoreCompileInputs.cache
+/Users/akashadhikari/Desktop/w3Ws/workshop3/obj/Debug/net10.0/workshop3.dll
+/Users/akashadhikari/Desktop/w3Ws/workshop3/obj/Debug/net10.0/refint/workshop3.dll
+/Users/akashadhikari/Desktop/w3Ws/workshop3/obj/Debug/net10.0/workshop3.pdb
+/Users/akashadhikari/Desktop/w3Ws/workshop3/obj/Debug/net10.0/workshop3.genruntimeconfig.cache
+/Users/akashadhikari/Desktop/w3Ws/workshop3/obj/Debug/net10.0/ref/workshop3.dll
